@@ -1,0 +1,11 @@
+Goal to know the difference between npm and npx
+1.To know the difference of npx and npm
+2.Exercise of create a reactapp two ways using vite.
+3.using npm
+4.using npx
+  --using npm create a react app--
+  1.you need to install
+  -Recommended you to install global.
+ CMD:npm install create -v//run this command.
+npm run dev
+CMD:npx install create-vite -g

@@ -1,0 +1,17 @@
+puprose of the project.
+ -React props
+ -React mapping:<Array data>
+
+ 1.Design ->
+  index.jsx:full application
+   usersection
+   ===>index.jsx:user entry
+   ===>mapp
+
+   create user section component
+    ->all of your usersection
+    inside 
+    step 6
+    create a single user card
+    create a afile  called singleuser
+    
