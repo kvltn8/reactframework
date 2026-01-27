@@ -1,6 +1,6 @@
 //Hold Full application
 import Header from "./Header/Header";
-import Mainsection from "./MainSection/MainSection";
+import MainSection from "./MainSection/MainSection";
 function App() {
   return (
     <div
@@ -8,7 +8,7 @@ function App() {
    
     >
       <Header />
-      <Mainsection />
+      <MainSection />
     </div>
   );
 }
